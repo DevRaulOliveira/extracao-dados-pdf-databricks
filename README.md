@@ -1,6 +1,6 @@
 <a id="topo"></a>
 
-# Conversor de arquivos PDFs em dados tabulares
+# Extração de dados PDFs no Databricks usando vetorização de imagem
 
 **🌐 Idioma / Language:** [Português](#pt) | [English](#en)
 
